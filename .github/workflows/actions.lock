@@ -17,14 +17,14 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/deed-validate.yml':
         - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/deed-ecosystem@3d7121b1c9df380e2776b61aa741b115de45fcaa'
+        - 'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412'
     '.github/workflows/dependabot-automerge.yml':
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/docker-build.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/dogfood-gate.yml':
         - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/deed-ecosystem@3d7121b1c9df380e2776b61aa741b115de45fcaa'
+        - 'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412'
         - 'hyperpolymath/k9-ecosystem@c3b9270670c837ae26a162416648ef194ad1341b'
     '.github/workflows/dogfood-summary.yml':
         - 'actions/checkout@v7.0.1'
@@ -67,7 +67,7 @@ workflows:
         - 'actions/configure-pages@v6.0.0'
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
-        - 'haskell-actions/setup@v2.12.1'
+        - 'haskell-actions/setup@v2.13.0'
     '.github/workflows/push-email-notify.yml':
         - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/quality.yml':
@@ -76,7 +76,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'softprops/action-gh-release@v3.0.6'
     '.github/workflows/rsr-compliance-canary.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/runtime-policy.yml':
@@ -223,9 +223,9 @@ dependencies:
         commit: 'sha1-abea47f85e598557f500fa1fd2ab7464fcb39406'
         owner_id: 1006268
         repo_id: 212984112
-    'haskell-actions/setup@v2.12.1':
-        ref: 'v2.12.1'
-        commit: 'sha1-0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d'
+    'haskell-actions/setup@v2.13.0':
+        ref: 'v2.13.0'
+        commit: 'sha1-32491538473d282b03c60123adbd44def9677079'
         owner_id: 75048950
         repo_id: 623796603
     'hyperpolymath/cicd-suite@222b1d950f7161022ed968868422fe0ac934f74a':
@@ -241,9 +241,9 @@ dependencies:
         commit: 'sha1-af7062381f7ae5f731c12051a671a373c72d7541'
         owner_id: 6759885
         repo_id: 1326697643
-    'hyperpolymath/deed-ecosystem@3d7121b1c9df380e2776b61aa741b115de45fcaa':
+    'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412':
         ref: 'main'
-        commit: 'sha1-3d7121b1c9df380e2776b61aa741b115de45fcaa'
+        commit: 'sha1-0e02a4880013762e92cf5e3f40952bab8a0be412'
         owner_id: 6759885
         repo_id: 1275649586
     'hyperpolymath/k9-ecosystem@c3b9270670c837ae26a162416648ef194ad1341b':
@@ -302,9 +302,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'softprops/action-gh-release@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    'softprops/action-gh-release@v3.0.6':
+        ref: 'v3.0.6'
+        commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
         owner_id: 2242
         repo_id: 204253808
     'sonarsource/sonarqube-scan-action@v8.5.1':
