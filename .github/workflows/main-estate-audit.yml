@@ -17,4 +17,4 @@ on:
 
 jobs:
   call-estate-audit:
-    uses: hyperpolymath/cicd-suite/.github/workflows/main-estate-audit.yml@222b1d950f7161022ed968868422fe0ac934f74a  # cicd-suite main 2026-09-19: PR#17 merged 2026-09-17 and its head f9e173a was orphaned by the squash-merge (NOT-ANCESTOR), failing this call and the governance pin check. Repinned per the prior note's own instruction.
+    uses: hyperpolymath/proven-cicd-and-workflows/.github/workflows/main-estate-audit.yml@ccc291461f2a0eecc96112c186a6bcab8720341e  # cicd-suite main 2026-09-19: PR#17 merged 2026-09-17 and its head f9e173a was orphaned by the squash-merge (NOT-ANCESTOR), failing this call and the governance pin check. Repinned per the prior note's own instruction.

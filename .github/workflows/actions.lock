@@ -55,8 +55,6 @@ workflows:
     '.github/workflows/label-triage.yml': []
     '.github/workflows/labels.yml': []
     '.github/workflows/lock-sync-gate.yml': []
-    '.github/workflows/main-estate-audit.yml':
-        - 'hyperpolymath/cicd-suite@222b1d950f7161022ed968868422fe0ac934f74a'
     '.github/workflows/mirror.yml':
         - 'hyperpolymath/standards@01c9b0c9f2646ebea0b30a9588462642ac94aee9'
     '.github/workflows/ossf-best-practices.yml':
@@ -228,19 +226,6 @@ dependencies:
         commit: 'sha1-9f3ac506801e8cf9661c4418b85eac599d33e426'
         owner_id: 75048950
         repo_id: 623796603
-    'hyperpolymath/cicd-suite@222b1d950f7161022ed968868422fe0ac934f74a':
-        ref: '222b1d950f7161022ed968868422fe0ac934f74a'
-        commit: 'sha1-222b1d950f7161022ed968868422fe0ac934f74a'
-        owner_id: 6759885
-        repo_id: 1326697643
-        uses:
-            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-            - 'hyperpolymath/cicd-suite@af7062381f7ae5f731c12051a671a373c72d7541'
-    'hyperpolymath/cicd-suite@af7062381f7ae5f731c12051a671a373c72d7541':
-        ref: 'af7062381f7ae5f731c12051a671a373c72d7541'
-        commit: 'sha1-af7062381f7ae5f731c12051a671a373c72d7541'
-        owner_id: 6759885
-        repo_id: 1326697643
     'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf':
         ref: 'main'
         commit: 'sha1-f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
