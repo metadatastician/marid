@@ -17,14 +17,14 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/deed-validate.yml':
         - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        - 'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f'
     '.github/workflows/dependabot-automerge.yml':
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/docker-build.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/dogfood-gate.yml':
         - 'actions/checkout@v7.0.1'
-        - 'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        - 'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f'
         - 'hyperpolymath/k9-ecosystem@4dddc3999d56caad60cc78d7dd8629d4dd824cae'
     '.github/workflows/dogfood-summary.yml':
         - 'actions/checkout@v7.0.1'
@@ -76,7 +76,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/attest-build-provenance@v4.2.2'
         - 'actions/checkout@v7.0.1'
-        - 'softprops/action-gh-release@v3.1.0'
+        - 'softprops/action-gh-release@v3.1.1'
     '.github/workflows/rsr-compliance-canary.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/runtime-policy.yml':
@@ -241,9 +241,9 @@ dependencies:
         commit: 'sha1-af7062381f7ae5f731c12051a671a373c72d7541'
         owner_id: 6759885
         repo_id: 1326697643
-    'hyperpolymath/deed-ecosystem@f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf':
+    'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f':
         ref: 'main'
-        commit: 'sha1-f0fcbcd6097b847a6b32fe0ee10cec3f1864f8cf'
+        commit: 'sha1-be028e3c7893c4681b74ca253e4054b9766aad1f'
         owner_id: 6759885
         repo_id: 1275649586
     'hyperpolymath/k9-ecosystem@4dddc3999d56caad60cc78d7dd8629d4dd824cae':
@@ -302,9 +302,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'softprops/action-gh-release@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-b8fc24e13ab96efed5a0dd7ec0e96411a26065e3'
+    'softprops/action-gh-release@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-4b16ca36ffa01f3b44351ceb81325d21f48602d5'
         owner_id: 2242
         repo_id: 204253808
     'sonarsource/sonarqube-scan-action@v9.0.0':
